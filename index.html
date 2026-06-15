@@ -73,19 +73,23 @@ nav a{margin:5px 10px}
 <section class='features'><h2 class='section-title' style='color:white'>Our Promise</h2><div class='features-grid'><div class='feature-box'>✔ Affordable Pricing</div><div class='feature-box'>✔ Fast Repairs</div><div class='feature-box'>✔ Genuine Parts</div><div class='feature-box'>✔ Customer Satisfaction</div></div></section>
 <section id='contact' class='contact'><h2 class='section-title'>Contact Us</h2><div class='contact-box'><h3>Samarth DigiFix</h3><p>📞 +91 9594743744</p><p>📧 samarthdigifix@gmail.com</p><p>🕒 Monday - Saturday | 9:00 AM - 8:00 PM</p><p>📍 Samarth DigiFix<br>Balkum, Thane West 400608</p><a class='btn' href='tel:+919594743744'>Call Now</a><a class='btn' href='https://wa.me/919594743744'>WhatsApp</a></div></section>
 <footer>© 2026 Samarth DigiFix. All Rights Reserved.</footer>
+
 <script>
 const images = [
-"https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1588702547919-26089e690ecc?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=80",
-"https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1920&q=90",
-"https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1920&q=90"
-]
+"https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1588702547919-26089e690ecc?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=75",
+"https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=75"
+];
+
+images.forEach(src => {
+  const img = new Image();
+  img.src = src;
+});
 
 let current = 0;
 const hero = document.getElementById("hero");
