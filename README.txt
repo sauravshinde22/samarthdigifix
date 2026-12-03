@@ -1,16 +1,34 @@
-Samarth DigiFix website update
+SAMARTH DIGIFIX WEBSITE
+=======================
 
-Included:
-- All 8 supplied HTML pages
-- assets/logo.webp: supplied Samarth DigiFix logo
-- assets/hero-01.webp through hero-10.webp: ten generated IT repair, computer accessory and networking photographs
-- css/style.css: responsive website styling
-- js/main.js: mobile navigation and automatic hero slideshow
+CONTENTS
+- index.html                 Main website
+- laptop-repair.html         Laptop repair service page
+- desktop-repair.html        Desktop repair service page
+- software-solutions.html    Software installation page
+- virus-removal.html         Virus removal page
+- data-recovery.html         Data recovery page
+- networking.html            Networking service page
+- accessories.html           New accessories catalogue page
+- css/style.css              Shared dark theme and responsive styling
+- js/main.js                 Mobile navigation behavior
+- images/                    Place your logo or other local images here
 
-How to use:
-1. Extract this ZIP.
-2. Upload the contents of the extracted folder to the same website root directory.
-3. Keep the assets, css and js folders in their current locations.
-4. Open index.html to test the homepage.
+HOW TO USE
+1. Extract the ZIP folder.
+2. Open index.html in a browser to preview the website.
+3. Upload the complete folder contents to your hosting or GitHub repository.
+4. Keep the css, js and images folders alongside the HTML files.
 
-The homepage hero background automatically changes every 4.5 seconds. The ten images are stored locally, so no external image service is required.
+LOGO
+The original HTML referred to images/logo.png, but no logo image was included with the uploaded files. The refreshed design therefore uses a text-based SD brand mark. If you have your logo PNG, place it in images/logo.png and it can be added to the header.
+
+CONTACT DETAILS RETAINED
+Phone: +91 95947 43744
+Email: samarthdigifix@gmail.com
+Address: Balkum, Thane West 400608, Maharashtra
+Hours: Monday-Saturday, 9:00 AM-8:00 PM
+
+NOTES
+- The accessories page lists categories; it does not imply live stock or confirmed pricing.
+- The hero background uses an online image and Google Fonts require an internet connection. The site layout and content remain usable without those external assets.
